@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.huellasegura.controller.MainController"
+            prefWidth="980" prefHeight="600">
+    <top>
+        <VBox spacing="10">
+            <padding><Insets top="15" right="15" bottom="10" left="15"/></padding>
+            <Label text="Huella Segura - GestiÃ³n de Refugio de Mascotas" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="txtBuscar" promptText="Buscar por nombre, especie o estado..." HBox.hgrow="ALWAYS"/>
+                <Button text="Registrar Mascota" onAction="#onRegistrar" style="-fx-background-color: #2e7d32; -fx-text-fill: white;"/>
+                <Button text="Editar" onAction="#onEditar"/>
+                <Button text="Eliminar" onAction="#onEliminar" style="-fx-background-color: #c62828; -fx-text-fill: white;"/>
+                <Button text="Refrescar" onAction="#onRefrescar"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <TableView fx:id="tablaMascotas">
+            <BorderPane.margin><Insets top="0" right="15" bottom="15" left="15"/></BorderPane.margin>
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="110"/>
+                <TableColumn fx:id="colEspecie" text="Especie" prefWidth="80"/>
+                <TableColumn fx:id="colEdad" text="Edad (m)" prefWidth="75"/>
+                <TableColumn fx:id="colFecha" text="Ingreso" prefWidth="95"/>
+                <TableColumn fx:id="colSalud" text="Salud" prefWidth="110"/>
+                <TableColumn fx:id="colAdopcion" text="AdopciÃ³n" prefWidth="95"/>
+                <TableColumn fx:id="colCuidados" text="Cuidados" prefWidth="165"/>
+                <TableColumn fx:id="colRequisitos" text="Requisitos AdopciÃ³n" prefWidth="185"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
