@@ -1,0 +1,4 @@
+﻿# Para Oracle 21c XE usa XEPDB1; si instalas Oracle 23ai Free cambia XEPDB1 por FREEPDB1
+db.url=jdbc:oracle:thin:@//localhost:1521/XEPDB1
+db.user=system
+db.password=TU_CONTRASENA_AQUI
